@@ -14,7 +14,7 @@
 
 ## 使い方（羅列）
 * Bayaki.exeとSkyTraqPlugin.dllを適当なフォルダに置く
-* Bayakiのデフォルトでは、GPXしか読み込めない。
+* Bayakiのデフォルトでは、GPXとKMLしか読み込めない。
 * Plugin化しているSkytraqを使うとGT-730FL/Sから位置情報を読み込める
 * SkyTraqPlugin.dllの読み込みはツールバーのコンテキストメニューから読み込む
 * 位置情報は一度読み込んだら基本は保持し続ける
